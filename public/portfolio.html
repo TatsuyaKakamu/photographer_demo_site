@@ -1,58 +1,227 @@
 <!doctype html>
 <html lang="ja">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Portfolio | BRAND</title>
-  <link rel="stylesheet" href="styles.css">
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Portfolio | BRAND AUTOMOTIVE PHOTOGRAPHY</title>
+  <meta name="description" content="SNS投稿・雑誌風・プロモーション用途の車両撮影。作例20点と、その場で出せる概算見積もり。（デモサイト）">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Portfolio | BRAND AUTOMOTIVE PHOTOGRAPHY">
+  <meta property="og:description" content="SNS投稿・雑誌風・プロモーション用途の車両撮影。作例20点と、その場で出せる概算見積もり。（デモサイト）">
+  <meta property="og:url" content="https://tatsuyakakamu.github.io/photographer_demo_site/portfolio.html">
+  <meta property="og:image" content="https://tatsuyakakamu.github.io/photographer_demo_site/assets/ogp.jpg">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="theme-color" content="#0B0C0E">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600&family=Inter:wght@400;500;600&family=Noto+Sans+JP:wght@400;500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@100..125,400..600&amp;family=Zen+Kaku+Gothic+New:wght@400;500;700&amp;display=swap">
+  <link rel="stylesheet" href="styles.css">
+  <script>document.documentElement.classList.add('js')</script>
 </head>
 <body>
-<div class="demo-banner" role="note">これはデモサイトです。フォーム送信は実行されません。</div>
-<header class="site-header">
-  <div class="container nav-row">
-    <a class="brand" href="./">BRAND AUTOMOTIVE PHOTOGRAPHY</a>
-    <button class="nav-toggle" aria-expanded="false" aria-controls="primary-nav">MENU</button>
-    <nav id="primary-nav">
-      <ul>
-        <li><a href="./">HOME</a></li>
-        <li><a class="active" href="portfolio.html">PORTFOLIO</a></li>
-        <li><a href="estimate.html">ESTIMATE</a></li>
-        <li><a href="about.html">ABOUT</a></li>
-        <li><a href="notes.html">NOTES</a></li>
-      </ul>
-    </nav>
-  </div>
-</header>
-
-<main class="section">
-  <div class="container">
-    <h1 class="reveal" style="font-family:var(--font-display);font-size:clamp(2rem,6vw,4rem)">Portfolio</h1>
-    <p class="lead reveal">Scenes shaped for editorial and SNS.</p>
-    <div class="filter-row" data-filter-container>
-      <button class="chip active" data-filter="All">All</button>
-      <button class="chip" data-filter="Night">Night</button>
-      <button class="chip" data-filter="Urban">Urban</button>
-      <button class="chip" data-filter="Coastal">Coastal</button>
-      <button class="chip" data-filter="Mountain">Mountain</button>
-      <button class="chip" data-filter="Detail">Detail</button>
-      <button class="chip" data-filter="Motion">Motion</button>
+  <a class="skip" href="#main">本文へ移動</a>
+  <div class="demo" role="note">これはデモサイトです。フォーム送信は実行されません。</div>
+  <header class="top">
+    <div class="bar">
+      <a class="brand" href="./">BRAND <small>AUTOMOTIVE PHOTOGRAPHY</small></a>
+      <button class="menu" type="button" aria-expanded="false" aria-controls="nav">MENU</button>
+      <nav id="nav" aria-label="メイン">
+        <a href="./">HOME</a>
+        <a href="portfolio.html" aria-current="page">PORTFOLIO</a>
+        <a href="estimate.html">ESTIMATE</a>
+        <a href="about.html">ABOUT</a>
+        <a href="notes.html">NOTES</a>
+      </nav>
     </div>
-    <div class="gallery" id="portfolio-grid"></div>
+  </header>
 
-    <section class="section">
-      <div class="card reveal">
-        <h2>このテイストで依頼する</h2>
-        <p class="lead">気になるカットの雰囲気を保ったまま、用途に合わせて撮影設計します。</p>
+  <main id="main">
+    <div class="title">
+      <h1>Portfolio</h1>
+      <p lang="en">Scenes shaped for editorial and SNS.</p>
+    </div>
+    <section class="sec first">
+      <div class="filter" role="group" aria-label="シーンで絞り込む" hidden><button type="button" data-filter="All" aria-pressed="true">All</button><button type="button" data-filter="Night" aria-pressed="false">Night</button><button type="button" data-filter="Urban" aria-pressed="false">Urban</button><button type="button" data-filter="Nature" aria-pressed="false">Nature</button><button type="button" data-filter="Motion" aria-pressed="false">Motion</button><button type="button" data-filter="Detail" aria-pressed="false">Detail</button></div>
+      <ul class="works" id="works">
+        <li class="work" data-scene="Night" style="--r:1.4981">
+          <a href="assets/portfolio/midnight-urban-generated.jpg">
+            <img src="assets/portfolio/midnight-urban-generated.jpg" width="1600" height="1068" loading="lazy" alt="雨上がりの夜の街に停まる黒いクーペ">
+            <span class="vh">Midnight Urban を拡大して Before/After と撮影データを見る</span>
+          </a>
+          <p class="cap"><span>Midnight Urban</span><span>Night</span></p>
+          <div class="meta"><dl><div><dt>Location</dt><dd>雨上がりの繁華街</dd></div><div><dt>Time</dt><dd>深夜</dd></div><div><dt>Exposure</dt><dd>ISO 1600・F1.8・1/80</dd></div></dl><p>濡れた路面とボディの両方に、ネオンの色を映した。</p></div>
+        </li>
+        <li class="work" data-scene="Urban" style="--r:1.4981">
+          <a href="https://images.unsplash.com/photo-1494905998402-395d579af36f?auto=format&amp;fit=crop&amp;w=1800&amp;q=80">
+            <img src="https://images.unsplash.com/photo-1494905998402-395d579af36f?auto=format&amp;fit=crop&amp;w=1000&amp;q=80" srcset="https://images.unsplash.com/photo-1494905998402-395d579af36f?auto=format&amp;fit=crop&amp;w=640&amp;q=80 640w, https://images.unsplash.com/photo-1494905998402-395d579af36f?auto=format&amp;fit=crop&amp;w=1000&amp;q=80 1000w, https://images.unsplash.com/photo-1494905998402-395d579af36f?auto=format&amp;fit=crop&amp;w=1600&amp;q=80 1600w" sizes="(max-width:760px) 100vw, 50vw" width="1600" height="1068" loading="lazy" alt="木立ごしの夕日を背に、駐車場に停まる黒いクーペ">
+            <span class="vh">Last Sun を拡大して Before/After と撮影データを見る</span>
+          </a>
+          <p class="cap"><span>Last Sun</span><span>Urban</span></p>
+          <div class="meta"><dl><div><dt>Location</dt><dd>街なかの駐車場</dd></div><div><dt>Time</dt><dd>日没前</dd></div><div><dt>Exposure</dt><dd>ISO 200・F2.8・1/500</dd></div></dl><p>低い太陽を車の真後ろに置き、ボンネットの縁だけを光らせた。</p></div>
+        </li>
+        <li class="work" data-scene="Motion" style="--r:1.4981">
+          <a href="https://images.unsplash.com/photo-1503376780353-7e6692767b70?auto=format&amp;fit=crop&amp;w=1800&amp;q=80">
+            <img src="https://images.unsplash.com/photo-1503376780353-7e6692767b70?auto=format&amp;fit=crop&amp;w=1000&amp;q=80" srcset="https://images.unsplash.com/photo-1503376780353-7e6692767b70?auto=format&amp;fit=crop&amp;w=640&amp;q=80 640w, https://images.unsplash.com/photo-1503376780353-7e6692767b70?auto=format&amp;fit=crop&amp;w=1000&amp;q=80 1000w, https://images.unsplash.com/photo-1503376780353-7e6692767b70?auto=format&amp;fit=crop&amp;w=1600&amp;q=80 1600w" sizes="(max-width:760px) 100vw, 50vw" width="1600" height="1068" loading="lazy" alt="高速道路を走る黒いセダンの後ろ姿">
+            <span class="vh">Rolling Black を拡大して Before/After と撮影データを見る</span>
+          </a>
+          <p class="cap"><span>Rolling Black</span><span>Motion</span></p>
+          <div class="meta"><dl><div><dt>Location</dt><dd>高速道路</dd></div><div><dt>Time</dt><dd>夕方</dd></div><div><dt>Exposure</dt><dd>ISO 100・F8・1/60</dd></div></dl><p>併走しながら遅いシャッターで追い、路面だけを流した。</p></div>
+        </li>
+        <li class="work" data-scene="Nature" style="--r:0.6678">
+          <a href="https://images.unsplash.com/photo-1606664515524-ed2f786a0bd6?auto=format&amp;fit=crop&amp;w=1800&amp;q=80">
+            <img src="https://images.unsplash.com/photo-1606664515524-ed2f786a0bd6?auto=format&amp;fit=crop&amp;w=1000&amp;q=80" srcset="https://images.unsplash.com/photo-1606664515524-ed2f786a0bd6?auto=format&amp;fit=crop&amp;w=640&amp;q=80 640w, https://images.unsplash.com/photo-1606664515524-ed2f786a0bd6?auto=format&amp;fit=crop&amp;w=1000&amp;q=80 1000w, https://images.unsplash.com/photo-1606664515524-ed2f786a0bd6?auto=format&amp;fit=crop&amp;w=1600&amp;q=80 1600w" sizes="(max-width:760px) 100vw, 50vw" width="1600" height="2396" loading="lazy" alt="未舗装の道に停まる黒い車の正面">
+            <span class="vh">Dirt Road を拡大して Before/After と撮影データを見る</span>
+          </a>
+          <p class="cap"><span>Dirt Road</span><span>Nature</span></p>
+          <div class="meta"><dl><div><dt>Location</dt><dd>畑のなかの未舗装路</dd></div><div><dt>Time</dt><dd>日没後</dd></div><div><dt>Exposure</dt><dd>ISO 400・F2.8・1/250</dd></div></dl><p>縦の構図で空を広く取り、黒い車を正面から重く見せた。</p></div>
+        </li>
+        <li class="work" data-scene="Nature" style="--r:1.4981">
+          <a href="https://images.unsplash.com/photo-1533473359331-0135ef1b58bf?auto=format&amp;fit=crop&amp;w=1800&amp;q=80">
+            <img src="https://images.unsplash.com/photo-1533473359331-0135ef1b58bf?auto=format&amp;fit=crop&amp;w=1000&amp;q=80" srcset="https://images.unsplash.com/photo-1533473359331-0135ef1b58bf?auto=format&amp;fit=crop&amp;w=640&amp;q=80 640w, https://images.unsplash.com/photo-1533473359331-0135ef1b58bf?auto=format&amp;fit=crop&amp;w=1000&amp;q=80 1000w, https://images.unsplash.com/photo-1533473359331-0135ef1b58bf?auto=format&amp;fit=crop&amp;w=1600&amp;q=80 1600w" sizes="(max-width:760px) 100vw, 50vw" width="1600" height="1068" loading="lazy" alt="赤い岩山の前に停まる白い大型車">
+            <span class="vh">Red Rock を拡大して Before/After と撮影データを見る</span>
+          </a>
+          <p class="cap"><span>Red Rock</span><span>Nature</span></p>
+          <div class="meta"><dl><div><dt>Location</dt><dd>赤い岩の荒野</dd></div><div><dt>Time</dt><dd>日中</dd></div><div><dt>Exposure</dt><dd>ISO 100・F5.6・1/800</dd></div></dl><p>空と岩を広く入れ、車を小さく置いて大きさを伝えた。</p></div>
+        </li>
+        <li class="work" data-scene="Detail" style="--r:1.4981">
+          <a href="assets/portfolio/steel-detail-generated.jpg">
+            <img src="assets/portfolio/steel-detail-generated.jpg" width="1600" height="1068" loading="lazy" alt="銀色の車のヘッドライトとフェンダーの接写">
+            <span class="vh">Steel Detail を拡大して Before/After と撮影データを見る</span>
+          </a>
+          <p class="cap"><span>Steel Detail</span><span>Detail</span></p>
+          <div class="meta"><dl><div><dt>Location</dt><dd>スタジオ</dd></div><div><dt>Exposure</dt><dd>ISO 100・F11・1/125</dd></div></dl><p>細長い光を数本映し込み、フェンダーの曲面を線で見せた。</p></div>
+        </li>
+        <li class="work" data-scene="Night" style="--r:1.3333">
+          <a href="https://images.unsplash.com/photo-1544636331-e26879cd4d9b?auto=format&amp;fit=crop&amp;w=1800&amp;q=80">
+            <img src="https://images.unsplash.com/photo-1544636331-e26879cd4d9b?auto=format&amp;fit=crop&amp;w=1000&amp;q=80" srcset="https://images.unsplash.com/photo-1544636331-e26879cd4d9b?auto=format&amp;fit=crop&amp;w=640&amp;q=80 640w, https://images.unsplash.com/photo-1544636331-e26879cd4d9b?auto=format&amp;fit=crop&amp;w=1000&amp;q=80 1000w, https://images.unsplash.com/photo-1544636331-e26879cd4d9b?auto=format&amp;fit=crop&amp;w=1600&amp;q=80 1600w" sizes="(max-width:760px) 100vw, 50vw" width="1600" height="1200" loading="lazy" alt="夜の街角に停まる白いスポーツカーの正面">
+            <span class="vh">White Front を拡大して Before/After と撮影データを見る</span>
+          </a>
+          <p class="cap"><span>White Front</span><span>Night</span></p>
+          <div class="meta"><dl><div><dt>Location</dt><dd>夜の街角</dd></div><div><dt>Time</dt><dd>夜</dd></div><div><dt>Exposure</dt><dd>ISO 1600・F2.8・1/60</dd></div></dl><p>正面の左右対称を崩さず、街の光を背景に散らした。</p></div>
+        </li>
+        <li class="work" data-scene="Nature" style="--r:1.4981">
+          <a href="assets/portfolio/coastal-light-generated.jpg">
+            <img src="assets/portfolio/coastal-light-generated.jpg" width="1600" height="1068" loading="lazy" alt="夕暮れの海沿いに停まる黒いクーペ">
+            <span class="vh">Coastal Light を拡大して Before/After と撮影データを見る</span>
+          </a>
+          <p class="cap"><span>Coastal Light</span><span>Nature</span></p>
+          <div class="meta"><dl><div><dt>Location</dt><dd>海沿いの道路</dd></div><div><dt>Time</dt><dd>日没前</dd></div><div><dt>Exposure</dt><dd>ISO 200・F5.6・1/500</dd></div></dl><p>海からの横光で、黒いボディに空の色を映した。</p></div>
+        </li>
+        <li class="work" data-scene="Urban" style="--r:1.4981">
+          <a href="https://images.unsplash.com/photo-1511919884226-fd3cad34687c?auto=format&amp;fit=crop&amp;w=1800&amp;q=80">
+            <img src="https://images.unsplash.com/photo-1511919884226-fd3cad34687c?auto=format&amp;fit=crop&amp;w=1000&amp;q=80" srcset="https://images.unsplash.com/photo-1511919884226-fd3cad34687c?auto=format&amp;fit=crop&amp;w=640&amp;q=80 640w, https://images.unsplash.com/photo-1511919884226-fd3cad34687c?auto=format&amp;fit=crop&amp;w=1000&amp;q=80 1000w, https://images.unsplash.com/photo-1511919884226-fd3cad34687c?auto=format&amp;fit=crop&amp;w=1600&amp;q=80 1600w" sizes="(max-width:760px) 100vw, 50vw" width="1600" height="1068" loading="lazy" alt="街路樹の前に停まる黄色いスポーツカー">
+            <span class="vh">Daylight Yellow を拡大して Before/After と撮影データを見る</span>
+          </a>
+          <p class="cap"><span>Daylight Yellow</span><span>Urban</span></p>
+          <div class="meta"><dl><div><dt>Location</dt><dd>街路樹のある通り</dd></div><div><dt>Time</dt><dd>日中</dd></div><div><dt>Exposure</dt><dd>ISO 200・F4・1/500</dd></div></dl><p>明るい緑を背景に、ボディの黄色をそのまま立たせた。</p></div>
+        </li>
+        <li class="work" data-scene="Night" style="--r:0.7105">
+          <a href="https://images.unsplash.com/photo-1617654112368-307921291f42?auto=format&amp;fit=crop&amp;w=1800&amp;q=80">
+            <img src="https://images.unsplash.com/photo-1617654112368-307921291f42?auto=format&amp;fit=crop&amp;w=1000&amp;q=80" srcset="https://images.unsplash.com/photo-1617654112368-307921291f42?auto=format&amp;fit=crop&amp;w=640&amp;q=80 640w, https://images.unsplash.com/photo-1617654112368-307921291f42?auto=format&amp;fit=crop&amp;w=1000&amp;q=80 1000w, https://images.unsplash.com/photo-1617654112368-307921291f42?auto=format&amp;fit=crop&amp;w=1600&amp;q=80 1600w" sizes="(max-width:760px) 100vw, 50vw" width="1600" height="2252" loading="lazy" alt="黒い背景の前に停まるスポーツカーの白黒写真">
+            <span class="vh">Black Stage を拡大して Before/After と撮影データを見る</span>
+          </a>
+          <p class="cap"><span>Black Stage</span><span>Night</span></p>
+          <div class="meta"><dl><div><dt>Location</dt><dd>暗い背景の前</dd></div><div><dt>Exposure</dt><dd>ISO 1250・F2.8・1/100</dd></div></dl><p>色をなくし、上半分を黒のまま残して面の起伏を見せた。</p></div>
+        </li>
+        <li class="work" data-scene="Urban" style="--r:1.5038">
+          <a href="https://images.unsplash.com/photo-1502877338535-766e1452684a?auto=format&amp;fit=crop&amp;w=1800&amp;q=80">
+            <img src="https://images.unsplash.com/photo-1502877338535-766e1452684a?auto=format&amp;fit=crop&amp;w=1000&amp;q=80" srcset="https://images.unsplash.com/photo-1502877338535-766e1452684a?auto=format&amp;fit=crop&amp;w=640&amp;q=80 640w, https://images.unsplash.com/photo-1502877338535-766e1452684a?auto=format&amp;fit=crop&amp;w=1000&amp;q=80 1000w, https://images.unsplash.com/photo-1502877338535-766e1452684a?auto=format&amp;fit=crop&amp;w=1600&amp;q=80 1600w" sizes="(max-width:760px) 100vw, 50vw" width="1600" height="1064" loading="lazy" alt="灰色の壁の前に停まる青いクーペの真横">
+            <span class="vh">Entrance Blue を拡大して Before/After と撮影データを見る</span>
+          </a>
+          <p class="cap"><span>Entrance Blue</span><span>Urban</span></p>
+          <div class="meta"><dl><div><dt>Location</dt><dd>倉庫の入口</dd></div><div><dt>Time</dt><dd>日中</dd></div><div><dt>Exposure</dt><dd>ISO 100・F5.6・1/160</dd></div></dl><p>色の少ない壁を選び、青いボディを際立たせた。</p></div>
+        </li>
+        <li class="work" data-scene="Motion" style="--r:1.3333">
+          <a href="https://images.unsplash.com/photo-1503736334956-4c8f8e92946d?auto=format&amp;fit=crop&amp;w=1800&amp;q=80">
+            <img src="https://images.unsplash.com/photo-1503736334956-4c8f8e92946d?auto=format&amp;fit=crop&amp;w=1000&amp;q=80" srcset="https://images.unsplash.com/photo-1503736334956-4c8f8e92946d?auto=format&amp;fit=crop&amp;w=640&amp;q=80 640w, https://images.unsplash.com/photo-1503736334956-4c8f8e92946d?auto=format&amp;fit=crop&amp;w=1000&amp;q=80 1000w, https://images.unsplash.com/photo-1503736334956-4c8f8e92946d?auto=format&amp;fit=crop&amp;w=1600&amp;q=80 1600w" sizes="(max-width:760px) 100vw, 50vw" width="1600" height="1200" loading="lazy" alt="並木道を走るオレンジ色のスポーツカー">
+            <span class="vh">Rolling Cut を拡大して Before/After と撮影データを見る</span>
+          </a>
+          <p class="cap"><span>Rolling Cut</span><span>Motion</span></p>
+          <div class="meta"><dl><div><dt>Location</dt><dd>並木道</dd></div><div><dt>Time</dt><dd>日中</dd></div><div><dt>Exposure</dt><dd>ISO 100・F11・1/60</dd></div></dl><p>車の速さにカメラを合わせ、木立と路面を流した。</p></div>
+        </li>
+        <li class="work" data-scene="Nature" style="--r:1.4235">
+          <a href="https://images.unsplash.com/photo-1553440569-bcc63803a83d?auto=format&amp;fit=crop&amp;w=1800&amp;q=80">
+            <img src="https://images.unsplash.com/photo-1553440569-bcc63803a83d?auto=format&amp;fit=crop&amp;w=1000&amp;q=80" srcset="https://images.unsplash.com/photo-1553440569-bcc63803a83d?auto=format&amp;fit=crop&amp;w=640&amp;q=80 640w, https://images.unsplash.com/photo-1553440569-bcc63803a83d?auto=format&amp;fit=crop&amp;w=1000&amp;q=80 1000w, https://images.unsplash.com/photo-1553440569-bcc63803a83d?auto=format&amp;fit=crop&amp;w=1600&amp;q=80 1600w" sizes="(max-width:760px) 100vw, 50vw" width="1600" height="1124" loading="lazy" alt="松林の前の道に停まる赤いクーペ">
+            <span class="vh">Pine Road を拡大して Before/After と撮影データを見る</span>
+          </a>
+          <p class="cap"><span>Pine Road</span><span>Nature</span></p>
+          <div class="meta"><dl><div><dt>Location</dt><dd>松林の道</dd></div><div><dt>Time</dt><dd>夕方</dd></div><div><dt>Exposure</dt><dd>ISO 160・F4・1/800</dd></div></dl><p>縦に伸びる木立の前に、低い車体を横に置いた。</p></div>
+        </li>
+        <li class="work" data-scene="Urban" style="--r:1.4981">
+          <a href="https://images.unsplash.com/photo-1493238792000-8113da705763?auto=format&amp;fit=crop&amp;w=1800&amp;q=80">
+            <img src="https://images.unsplash.com/photo-1493238792000-8113da705763?auto=format&amp;fit=crop&amp;w=1000&amp;q=80" srcset="https://images.unsplash.com/photo-1493238792000-8113da705763?auto=format&amp;fit=crop&amp;w=640&amp;q=80 640w, https://images.unsplash.com/photo-1493238792000-8113da705763?auto=format&amp;fit=crop&amp;w=1000&amp;q=80 1000w, https://images.unsplash.com/photo-1493238792000-8113da705763?auto=format&amp;fit=crop&amp;w=1600&amp;q=80 1600w" sizes="(max-width:760px) 100vw, 50vw" width="1600" height="1068" loading="lazy" alt="夕方の車道で赤く光る黒い車のテールランプ">
+            <span class="vh">Tail Lamp を拡大して Before/After と撮影データを見る</span>
+          </a>
+          <p class="cap"><span>Tail Lamp</span><span>Urban</span></p>
+          <div class="meta"><dl><div><dt>Location</dt><dd>市街地の車道</dd></div><div><dt>Time</dt><dd>夕方</dd></div><div><dt>Exposure</dt><dd>ISO 400・F2・1/200</dd></div></dl><p>街の明かりを大きくぼかし、テールランプの赤に目を集めた。</p></div>
+        </li>
+        <li class="work" data-scene="Detail" style="--r:0.6667">
+          <a href="https://images.unsplash.com/photo-1542282088-fe8426682b8f?auto=format&amp;fit=crop&amp;w=1800&amp;q=80">
+            <img src="https://images.unsplash.com/photo-1542282088-fe8426682b8f?auto=format&amp;fit=crop&amp;w=1000&amp;q=80" srcset="https://images.unsplash.com/photo-1542282088-fe8426682b8f?auto=format&amp;fit=crop&amp;w=640&amp;q=80 640w, https://images.unsplash.com/photo-1542282088-fe8426682b8f?auto=format&amp;fit=crop&amp;w=1000&amp;q=80 1000w, https://images.unsplash.com/photo-1542282088-fe8426682b8f?auto=format&amp;fit=crop&amp;w=1600&amp;q=80 1600w" sizes="(max-width:760px) 100vw, 50vw" width="1600" height="2400" loading="lazy" alt="地下駐車場で青白く光るヘッドライト">
+            <span class="vh">Cold Light を拡大して Before/After と撮影データを見る</span>
+          </a>
+          <p class="cap"><span>Cold Light</span><span>Detail</span></p>
+          <div class="meta"><dl><div><dt>Location</dt><dd>地下駐車場</dd></div><div><dt>Exposure</dt><dd>ISO 800・F2.8・1/60</dd></div></dl><p>車の片側だけを写し、青白いランプを主役にした。</p></div>
+        </li>
+        <li class="work" data-scene="Night" style="--r:1.6949">
+          <a href="https://images.unsplash.com/photo-1492144534655-ae79c964c9d7?auto=format&amp;fit=crop&amp;w=1800&amp;q=80">
+            <img src="https://images.unsplash.com/photo-1492144534655-ae79c964c9d7?auto=format&amp;fit=crop&amp;w=1000&amp;q=80" srcset="https://images.unsplash.com/photo-1492144534655-ae79c964c9d7?auto=format&amp;fit=crop&amp;w=640&amp;q=80 640w, https://images.unsplash.com/photo-1492144534655-ae79c964c9d7?auto=format&amp;fit=crop&amp;w=1000&amp;q=80 1000w, https://images.unsplash.com/photo-1492144534655-ae79c964c9d7?auto=format&amp;fit=crop&amp;w=1600&amp;q=80 1600w" sizes="(max-width:760px) 100vw, 50vw" width="1600" height="944" loading="lazy" alt="暗いガレージで光を受ける白いクーペ">
+            <span class="vh">Garage Dark を拡大して Before/After と撮影データを見る</span>
+          </a>
+          <p class="cap"><span>Garage Dark</span><span>Night</span></p>
+          <div class="meta"><dl><div><dt>Location</dt><dd>屋内ガレージ</dd></div><div><dt>Exposure</dt><dd>ISO 800・F2.8・1/60</dd></div></dl><p>奥の車を暗く沈め、手前の1台だけに光を当てた。</p></div>
+        </li>
+        <li class="work" data-scene="Urban" style="--r:1.4981">
+          <a href="https://images.unsplash.com/photo-1532581140115-3e355d1ed1de?auto=format&amp;fit=crop&amp;w=1800&amp;q=80">
+            <img src="https://images.unsplash.com/photo-1532581140115-3e355d1ed1de?auto=format&amp;fit=crop&amp;w=1000&amp;q=80" srcset="https://images.unsplash.com/photo-1532581140115-3e355d1ed1de?auto=format&amp;fit=crop&amp;w=640&amp;q=80 640w, https://images.unsplash.com/photo-1532581140115-3e355d1ed1de?auto=format&amp;fit=crop&amp;w=1000&amp;q=80 1000w, https://images.unsplash.com/photo-1532581140115-3e355d1ed1de?auto=format&amp;fit=crop&amp;w=1600&amp;q=80 1600w" sizes="(max-width:760px) 100vw, 50vw" width="1600" height="1068" loading="lazy" alt="石造りの建物の前に停まるオレンジ色のスポーツカーの真横">
+            <span class="vh">Side Profile を拡大して Before/After と撮影データを見る</span>
+          </a>
+          <p class="cap"><span>Side Profile</span><span>Urban</span></p>
+          <div class="meta"><dl><div><dt>Location</dt><dd>石造りの建物の前</dd></div><div><dt>Time</dt><dd>日中</dd></div><div><dt>Exposure</dt><dd>ISO 100・F8・1/125</dd></div></dl><p>背景の色を抑え、くさび形の横顔だけに色を残した。</p></div>
+        </li>
+        <li class="work" data-scene="Urban" style="--r:1.7778">
+          <a href="https://images.unsplash.com/photo-1489824904134-891ab64532f1?auto=format&amp;fit=crop&amp;w=1800&amp;q=80">
+            <img src="https://images.unsplash.com/photo-1489824904134-891ab64532f1?auto=format&amp;fit=crop&amp;w=1000&amp;q=80" srcset="https://images.unsplash.com/photo-1489824904134-891ab64532f1?auto=format&amp;fit=crop&amp;w=640&amp;q=80 640w, https://images.unsplash.com/photo-1489824904134-891ab64532f1?auto=format&amp;fit=crop&amp;w=1000&amp;q=80 1000w, https://images.unsplash.com/photo-1489824904134-891ab64532f1?auto=format&amp;fit=crop&amp;w=1600&amp;q=80 1600w" sizes="(max-width:760px) 100vw, 50vw" width="1600" height="900" loading="lazy" alt="建物の前に停まる、丸い形のオレンジ色の旧車の真横">
+            <span class="vh">Old Orange を拡大して Before/After と撮影データを見る</span>
+          </a>
+          <p class="cap"><span>Old Orange</span><span>Urban</span></p>
+          <div class="meta"><dl><div><dt>Location</dt><dd>低層の建物の前</dd></div><div><dt>Time</dt><dd>日中</dd></div><div><dt>Exposure</dt><dd>ISO 125・F9・1/250</dd></div></dl><p>真横から構え、丸い輪郭を建物の直線と並べた。</p></div>
+        </li>
+        <li class="work" data-scene="Nature" style="--r:1.4981">
+          <a href="https://images.unsplash.com/photo-1552519507-da3b142c6e3d?auto=format&amp;fit=crop&amp;w=1800&amp;q=80">
+            <img src="https://images.unsplash.com/photo-1552519507-da3b142c6e3d?auto=format&amp;fit=crop&amp;w=1000&amp;q=80" srcset="https://images.unsplash.com/photo-1552519507-da3b142c6e3d?auto=format&amp;fit=crop&amp;w=640&amp;q=80 640w, https://images.unsplash.com/photo-1552519507-da3b142c6e3d?auto=format&amp;fit=crop&amp;w=1000&amp;q=80 1000w, https://images.unsplash.com/photo-1552519507-da3b142c6e3d?auto=format&amp;fit=crop&amp;w=1600&amp;q=80 1600w" sizes="(max-width:760px) 100vw, 50vw" width="1600" height="1068" loading="lazy" alt="夕方の砂地に停まる青いクーペ">
+            <span class="vh">Desert Blue を拡大して Before/After と撮影データを見る</span>
+          </a>
+          <p class="cap"><span>Desert Blue</span><span>Nature</span></p>
+          <div class="meta"><dl><div><dt>Location</dt><dd>砂地の丘</dd></div><div><dt>Time</dt><dd>夕方</dd></div><div><dt>Exposure</dt><dd>ISO 200・F6.3・1/400</dd></div></dl><p>乾いた砂の色に、反対の色の青を合わせた。</p></div>
+        </li>
+        <li class="work" data-scene="Detail" style="--r:1.3333">
+          <a href="https://images.unsplash.com/photo-1517524206127-48bbd363f3d7?auto=format&amp;fit=crop&amp;w=1800&amp;q=80">
+            <img src="https://images.unsplash.com/photo-1517524206127-48bbd363f3d7?auto=format&amp;fit=crop&amp;w=1000&amp;q=80" srcset="https://images.unsplash.com/photo-1517524206127-48bbd363f3d7?auto=format&amp;fit=crop&amp;w=640&amp;q=80 640w, https://images.unsplash.com/photo-1517524206127-48bbd363f3d7?auto=format&amp;fit=crop&amp;w=1000&amp;q=80 1000w, https://images.unsplash.com/photo-1517524206127-48bbd363f3d7?auto=format&amp;fit=crop&amp;w=1600&amp;q=80 1600w" sizes="(max-width:760px) 100vw, 50vw" width="1600" height="1200" loading="lazy" alt="工場でバイクのエンジンに向かう整備士">
+            <span class="vh">Engine Bench を拡大して Before/After と撮影データを見る</span>
+          </a>
+          <p class="cap"><span>Engine Bench</span><span>Detail</span></p>
+          <div class="meta"><dl><div><dt>Location</dt><dd>整備工場</dd></div><div><dt>Time</dt><dd>日中</dd></div><div><dt>Exposure</dt><dd>ISO 800・F2.8・1/125</dd></div></dl><p>窓の光だけで、バイクのエンジンと整備士の手元を写した。</p></div>
+        </li>
+      </ul>
+    </section>
+    <section class="sec split ask reveal">
+      <h2>このテイストで<i>依頼する</i></h2>
+      <div>
+        <p>気になるカットの雰囲気を保ったまま、用途に合わせて撮影設計します。</p>
         <a class="btn" href="estimate.html">概算見積もりを試す</a>
       </div>
     </section>
-  </div>
-</main>
+  </main>
 
-<footer><div class="container">© BRAND AUTOMOTIVE PHOTOGRAPHY</div></footer>
-<script src="app.js"></script>
+  <footer class="foot">
+    <p>お問い合わせ: info@example.com</p>
+    <p><a href="notes.html">Terms</a></p>
+    <p class="about-demo">写真家向けの制作見本です。作例は素材写真と生成画像を使っています。</p>
+    <p>© BRAND AUTOMOTIVE PHOTOGRAPHY</p>
+  </footer>
+  <script src="app.js" onerror="document.documentElement.classList.remove('js')"></script>
+  <script src="gallery.js"></script>
 </body>
 </html>

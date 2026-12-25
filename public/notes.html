@@ -1,37 +1,45 @@
 <!doctype html>
 <html lang="ja">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Notes / Terms</title>
-  <link rel="stylesheet" href="styles.css">
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Notes / Terms | BRAND AUTOMOTIVE PHOTOGRAPHY</title>
+  <meta name="description" content="SNS投稿・雑誌風・プロモーション用途の車両撮影。作例20点と、その場で出せる概算見積もり。（デモサイト）">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Notes / Terms | BRAND AUTOMOTIVE PHOTOGRAPHY">
+  <meta property="og:description" content="SNS投稿・雑誌風・プロモーション用途の車両撮影。作例20点と、その場で出せる概算見積もり。（デモサイト）">
+  <meta property="og:url" content="https://tatsuyakakamu.github.io/photographer_demo_site/notes.html">
+  <meta property="og:image" content="https://tatsuyakakamu.github.io/photographer_demo_site/assets/ogp.jpg">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="theme-color" content="#0B0C0E">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600&family=Inter:wght@400;500;600&family=Noto+Sans+JP:wght@400;500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@100..125,400..600&amp;family=Zen+Kaku+Gothic+New:wght@400;500;700&amp;display=swap">
+  <link rel="stylesheet" href="styles.css">
+  <script>document.documentElement.classList.add('js')</script>
 </head>
 <body>
-<div class="demo-banner" role="note">これはデモサイトです。フォーム送信は実行されません。</div>
-<header class="site-header">
-  <div class="container nav-row">
-    <a class="brand" href="./">BRAND AUTOMOTIVE PHOTOGRAPHY</a>
-    <button class="nav-toggle" aria-expanded="false" aria-controls="primary-nav">MENU</button>
-    <nav id="primary-nav">
-      <ul>
-        <li><a href="./">HOME</a></li>
-        <li><a href="portfolio.html">PORTFOLIO</a></li>
-        <li><a href="estimate.html">ESTIMATE</a></li>
-        <li><a href="about.html">ABOUT</a></li>
-        <li><a class="active" href="notes.html">NOTES</a></li>
-      </ul>
-    </nav>
-  </div>
-</header>
+  <a class="skip" href="#main">本文へ移動</a>
+  <div class="demo" role="note">これはデモサイトです。フォーム送信は実行されません。</div>
+  <header class="top">
+    <div class="bar">
+      <a class="brand" href="./">BRAND <small>AUTOMOTIVE PHOTOGRAPHY</small></a>
+      <button class="menu" type="button" aria-expanded="false" aria-controls="nav">MENU</button>
+      <nav id="nav" aria-label="メイン">
+        <a href="./">HOME</a>
+        <a href="portfolio.html">PORTFOLIO</a>
+        <a href="estimate.html">ESTIMATE</a>
+        <a href="about.html">ABOUT</a>
+        <a href="notes.html" aria-current="page">NOTES</a>
+      </nav>
+    </div>
+  </header>
 
-<main class="section">
-  <div class="container reveal">
-    <h1 style="font-family:var(--font-display);font-size:clamp(2rem,6vw,3.6rem)">Notes / Terms</h1>
-    <div class="card">
-      <ul>
+  <main id="main">
+    <div class="title"><h1>Notes / Terms</h1></div>
+    <section class="sec first">
+      <ul class="notes">
         <li>本見積もりは概算です。正式見積もりは条件確認後に確定します。</li>
         <li>交通費・有料道路・駐車料金は別途となる場合があります。</li>
         <li>天候不良時は延期相談が可能です（延期規定あり）。</li>
@@ -43,11 +51,15 @@
         <li>納期は通常7〜14日、短納期は追加料金で対応します。</li>
         <li>個人情報は依頼対応と連絡以外の目的では使用しません。</li>
       </ul>
-    </div>
-  </div>
-</main>
+    </section>
+  </main>
 
-<footer><div class="container">お問い合わせ: info@example.com</div></footer>
-<script src="app.js"></script>
+  <footer class="foot">
+    <p>お問い合わせ: info@example.com</p>
+    <p><a href="notes.html">Terms</a></p>
+    <p class="about-demo">写真家向けの制作見本です。作例は素材写真と生成画像を使っています。</p>
+    <p>© BRAND AUTOMOTIVE PHOTOGRAPHY</p>
+  </footer>
+  <script src="app.js" onerror="document.documentElement.classList.remove('js')"></script>
 </body>
 </html>
