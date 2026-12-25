@@ -28,7 +28,7 @@
 - フッターの断り: 写真家向けの制作見本です。作例は素材写真と生成画像を使っています。
 - ナビ: HOME / PORTFOLIO / ESTIMATE / ABOUT / NOTES（スマホは MENU ボタンで開く）
 - 右下の固定ボタン（Home だけ）: 概算見積もり
-- フッター（全ページ同じ）: お問い合わせ: info@example.com / Instagram: @brand.automotive / Terms / © BRAND AUTOMOTIVE PHOTOGRAPHY
+- フッター（全ページ同じ）: お問い合わせ: info@example.com / Terms / © BRAND AUTOMOTIVE PHOTOGRAPHY
 - 前のサイトにあった Finder（ISO・時刻・YOKOHAMA などを四隅に出す飾りと ON/OFF ボタン）は載せない
 - 読み上げ・キーボード用: 本文へ移動 / メイン（ナビの名前）
 
