@@ -1,109 +1,164 @@
 <!doctype html>
 <html lang="ja">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Estimate / Request</title>
-  <link rel="stylesheet" href="styles.css">
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Estimate / Request | BRAND AUTOMOTIVE PHOTOGRAPHY</title>
+  <meta name="description" content="SNS投稿・雑誌風・プロモーション用途の車両撮影。作例20点と、その場で出せる概算見積もり。（デモサイト）">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Estimate / Request | BRAND AUTOMOTIVE PHOTOGRAPHY">
+  <meta property="og:description" content="SNS投稿・雑誌風・プロモーション用途の車両撮影。作例20点と、その場で出せる概算見積もり。（デモサイト）">
+  <meta property="og:url" content="https://tatsuyakakamu.github.io/photographer_demo_site/estimate.html">
+  <meta property="og:image" content="https://tatsuyakakamu.github.io/photographer_demo_site/assets/ogp.jpg">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="theme-color" content="#0B0C0E">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600&family=Inter:wght@400;500;600&family=Noto+Sans+JP:wght@400;500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@100..125,400..600&amp;family=Zen+Kaku+Gothic+New:wght@400;500;700&amp;display=swap">
+  <link rel="stylesheet" href="styles.css">
+  <script>document.documentElement.classList.add('js')</script>
 </head>
 <body>
-<div class="demo-banner" role="note">これはデモサイトです。フォーム送信は実行されません。</div>
-<header class="site-header">
-  <div class="container nav-row">
-    <a class="brand" href="./">BRAND AUTOMOTIVE PHOTOGRAPHY</a>
-    <button class="nav-toggle" aria-expanded="false" aria-controls="primary-nav">MENU</button>
-    <nav id="primary-nav">
-      <ul>
-        <li><a href="./">HOME</a></li>
-        <li><a href="portfolio.html">PORTFOLIO</a></li>
-        <li><a class="active" href="estimate.html">ESTIMATE</a></li>
-        <li><a href="about.html">ABOUT</a></li>
-        <li><a href="notes.html">NOTES</a></li>
-      </ul>
-    </nav>
-  </div>
-</header>
+  <a class="skip" href="#main">本文へ移動</a>
+  <div class="demo" role="note">これはデモサイトです。フォーム送信は実行されません。</div>
+  <header class="top">
+    <div class="bar">
+      <a class="brand" href="./">BRAND <small>AUTOMOTIVE PHOTOGRAPHY</small></a>
+      <button class="menu" type="button" aria-expanded="false" aria-controls="nav">MENU</button>
+      <nav id="nav" aria-label="メイン">
+        <a href="./">HOME</a>
+        <a href="portfolio.html">PORTFOLIO</a>
+        <a href="estimate.html" aria-current="page">ESTIMATE</a>
+        <a href="about.html">ABOUT</a>
+        <a href="notes.html">NOTES</a>
+      </nav>
+    </div>
+  </header>
 
-<main class="section">
-  <div class="container">
-    <h1 style="font-family:var(--font-display);font-size:clamp(2rem,6vw,3.6rem)">Estimate / Request</h1>
-    <p class="lead">
-      プリセットを起点に、必要に応じて内容を追加・削除できます。<br>
-      ※プリセット内容を減らすとセット割引は解除されます。<a href="notes.html">注意事項を見る</a>
-    </p>
-
-    <div class="two-col">
+  <main id="main">
+    <div class="title">
+      <h1>Estimate / Request</h1>
+      <p>プリセットを起点に、必要に応じて内容を追加・削除できます。<br>※プリセット内容を減らすとセット割引は解除されます。<a href="notes.html">注意事項を見る</a></p>
+    </div>
+    <div class="sec first estimate">
       <form id="estimate-form">
         <fieldset>
           <legend>ベースプラン</legend>
-          <label><input type="radio" checked disabled> 1台撮影ベース（35,000円 税別）</label>
+          <label class="pick"><input type="radio" name="base" checked data-label="1台撮影ベース" data-price="35000"><span class="what">1台撮影ベース</span><span class="cost">35,000円 税別</span></label>
         </fieldset>
-
         <fieldset>
           <legend>おすすめプリセット（割引適用）</legend>
-          <div id="preset-list" class="preset-grid"></div>
+            <label class="pick preset">
+              <input type="radio" name="preset" value="sns_starter" data-label="SNSスターター" data-price="6000" data-includes="retouch">
+              <span class="what"><b>SNSスターター</b><span>投稿用の基本品質を押さえたい方向け。</span><small>レタッチ強化</small></span>
+              <span class="cost"><s>8,000円</s><b>6,000円</b><small>セット割引 2,000円</small></span>
+            </label>
+            <label class="pick preset">
+              <input type="radio" name="preset" value="editorial" data-label="エディトリアル" data-price="18000" data-includes="night retouch weekend" checked>
+              <span class="what"><b>エディトリアル</b><span>雑誌風の見せ方に必要な定番セット。</span><small>夜景撮影・レタッチ強化・土日祝対応</small></span>
+              <span class="cost"><s>24,000円</s><b>18,000円</b><small>セット割引 6,000円</small></span>
+            </label>
+            <label class="pick preset">
+              <input type="radio" name="preset" value="campaign" data-label="キャンペーン" data-price="42000" data-includes="night extra_location video retouch rush">
+              <span class="what"><b>キャンペーン</b><span>訴求力とスピードを優先する商用向け。</span><small>夜景撮影・ロケ地追加・動画撮影追加・レタッチ強化・納期短縮</small></span>
+              <span class="cost"><s>56,000円</s><b>42,000円</b><small>セット割引 14,000円</small></span>
+            </label>
         </fieldset>
-
         <fieldset>
           <legend>追加 / 調整オプション</legend>
-          <div id="option-list"></div>
+            <label class="pick">
+              <input type="checkbox" name="options" value="extra_cuts" data-label="追加カット" data-price="5000">
+              <span class="what">追加カット</span>
+              <span class="cost">+5,000円</span>
+            </label>
+            <label class="pick">
+              <input type="checkbox" name="options" value="night" data-label="夜景撮影" data-price="8000" checked>
+              <span class="what">夜景撮影</span>
+              <span class="cost">+8,000円</span>
+            </label>
+            <label class="pick">
+              <input type="checkbox" name="options" value="extra_location" data-label="ロケ地追加" data-price="10000">
+              <span class="what">ロケ地追加</span>
+              <span class="cost">+10,000円</span>
+            </label>
+            <label class="pick">
+              <input type="checkbox" name="options" value="video" data-label="動画撮影追加" data-price="20000">
+              <span class="what">動画撮影追加</span>
+              <span class="cost">+20,000円</span>
+            </label>
+            <label class="pick">
+              <input type="checkbox" name="options" value="retouch" data-label="レタッチ強化" data-price="8000" checked>
+              <span class="what">レタッチ強化</span>
+              <span class="cost">+8,000円</span>
+            </label>
+            <label class="pick">
+              <input type="checkbox" name="options" value="rush" data-label="納期短縮" data-price="10000">
+              <span class="what">納期短縮</span>
+              <span class="cost">+10,000円</span>
+            </label>
+            <label class="pick">
+              <input type="checkbox" name="options" value="weekend" data-label="土日祝対応" data-price="8000" checked>
+              <span class="what">土日祝対応</span>
+              <span class="cost">+8,000円</span>
+            </label>
         </fieldset>
-
         <fieldset>
           <legend>撮影条件</legend>
-          <label>出張距離
+          <label class="field"><span>出張距離</span>
             <select name="travel_distance">
-              <option value="0">20km以内（追加なし）</option>
-              <option value="1">20〜50km（+5,000円）</option>
-              <option value="2">50km超（+10,000円）</option>
+              <option value="0" data-label="20km以内" data-price="0">20km以内（追加なし）</option>
+              <option value="1" data-label="20〜50km" data-price="5000">20〜50km（+5,000円）</option>
+              <option value="2" data-label="50km超" data-price="10000">50km超（+10,000円）</option>
             </select>
           </label>
         </fieldset>
-
         <fieldset>
           <legend>お客様情報</legend>
-          <label>名前*<input name="name" autocomplete="name" required></label>
-          <label>メール*<input type="email" name="email" autocomplete="email" required></label>
-          <label>電話番号*<input name="phone" autocomplete="tel" required></label>
-          <label>SNSアカウント<input name="sns" placeholder="例: @your_account"></label>
+          <label class="field"><span>名前<span class="req">*</span></span><input type="text" name="name" autocomplete="name" required></label>
+          <label class="field"><span>メール<span class="req">*</span></span><input type="email" name="email" autocomplete="email" required></label>
+          <label class="field"><span>電話番号<span class="req">*</span></span><input type="tel" name="phone" autocomplete="tel" required></label>
+          <label class="field"><span>SNSアカウント</span><input type="text" name="sns" placeholder="例: @your_account"></label>
         </fieldset>
-
         <fieldset>
           <legend>撮影情報</legend>
-          <label>車種*<input name="vehicle" required></label>
-          <label>希望日時*<input name="preferred_date" placeholder="例: 2026-05-12 PM" required></label>
-          <label>撮影場所*<input name="location" required></label>
-          <label>用途*<input name="usage" placeholder="SNS投稿 / 雑誌風 / 広告素材" required></label>
-          <label>希望する雰囲気<textarea name="mood" placeholder="重厚感重視、夜景中心、艶感を強めたい など"></textarea></label>
-          <label>参考イメージURL<input type="url" name="reference_url"></label>
-          <label>備考<textarea name="notes"></textarea></label>
+          <label class="field"><span>車種<span class="req">*</span></span><input type="text" name="vehicle" required></label>
+          <label class="field"><span>希望日時<span class="req">*</span></span><input type="text" name="preferred_date" placeholder="例: 2026-05-12 PM" required></label>
+          <label class="field"><span>撮影場所<span class="req">*</span></span><input type="text" name="location" required></label>
+          <label class="field"><span>用途<span class="req">*</span></span><input type="text" name="usage" placeholder="SNS投稿 / 雑誌風 / 広告素材" required></label>
+          <label class="field"><span>希望する雰囲気</span><textarea name="mood" rows="3" placeholder="重厚感重視、夜景中心、艶感を強めたい など"></textarea></label>
+          <label class="field"><span>参考イメージURL</span><input type="url" name="reference_url"></label>
+          <label class="field"><span>備考</span><textarea name="notes" rows="3"></textarea></label>
         </fieldset>
-
         <fieldset>
           <legend>同意</legend>
-          <label><input type="checkbox" name="consent" value="yes" required> 注意事項を確認し、概算見積もりであることに同意します。*</label>
+          <label class="pick"><input type="checkbox" name="consent" value="yes" required><span class="what">注意事項を確認し、概算見積もりであることに同意します。<span class="req">*</span></span></label>
         </fieldset>
-
-        <button class="btn" type="submit">概算を添えて依頼を送信する</button>
-        <p id="form-status" class="form-status" aria-live="polite"></p>
+        <button class="btn" type="submit" disabled>概算を添えて依頼を送信する</button>
       </form>
-
-      <aside class="summary">
-        <h3>概算見積もり内訳</h3>
-        <p id="discount-state" class="discount-state"></p>
-        <div id="estimate-summary"></div>
+      <aside class="summary" id="summary" aria-labelledby="summary-title">
+        <h2 id="summary-title">概算見積もり内訳</h2>
+        <p class="state" id="discount-state" role="status"></p>
+        <dl id="lines"></dl>
         <p class="notice">本見積もりは概算です。正式な金額は、撮影条件、場所、スケジュール、天候、車両台数、使用用途等を確認後にご案内します。</p>
       </aside>
     </div>
-  </div>
-</main>
+    <a class="total-bar" id="total-bar" href="#summary" hidden><span>税込概算合計</span><b></b></a>
+    <dialog class="modal" id="demo-modal" aria-labelledby="demo-title">
+      <h2 id="demo-title">これはデモサイトです</h2>
+      <p>フォームの送信処理は実行されません。実運用では、入力された内容が指定アドレスへメール送信される想定です。</p>
+      <div class="acts"><a class="btn" href="thanks.html">デモ完了画面を見る</a><button class="btn sub" type="button">フォームに戻る</button></div>
+    </dialog>
+  </main>
 
-<footer>
-  <div class="container">送信後は自動返信メール（開発環境ではログ保存）を案内します。</div>
-</footer>
-<script src="app.js"></script>
+  <footer class="foot">
+    <p>お問い合わせ: info@example.com</p>
+    <p>Instagram: @brand.automotive</p>
+    <p><a href="notes.html">Terms</a></p>
+    <p class="about-demo">写真家向けの制作見本です。作例は素材写真と生成画像を使っています。</p>
+    <p>© BRAND AUTOMOTIVE PHOTOGRAPHY</p>
+  </footer>
+  <script src="app.js" onerror="document.documentElement.classList.remove('js')"></script>
+  <script src="estimate.js"></script>
 </body>
 </html>

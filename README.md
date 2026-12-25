@@ -19,7 +19,12 @@ http://localhost:3000
 
 ## 実装内容
 - Home / Portfolio / Estimate / About / Notes / Thanks
-- シーン別フィルタ付きポートフォリオ（20枚）
+- 照明が車体を横切るファーストビュー
+- シーン別フィルタ付きポートフォリオ（20枚）と、Before/After の拡大画面
 - 概算見積もりシミュレーター（税計算・内訳）
 - フォーム送信時のデモモーダル（GitHub Pages 上ではこのフローのみ動作）
-- ローカル開発時のみ有効な依頼送信API（`/api/request`）と保存先 `data/requests.json` / `data/mail.log`
+- ローカル用の依頼送信API（`/api/request`。画面からは呼んでいない）と保存先 `data/requests.json` / `data/mail.log`
+
+## 直すとき
+
+先に `CONTENTS.md`（載せる文章）と `DESIGN.md`（見た目の決まり）を読む。
